@@ -247,9 +247,8 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  gap: 20px;
+  justify-content: center;
+  gap: 26px;
 }
 
 .nav-links a {
