@@ -1330,12 +1330,7 @@ export default function App() {
       {currentPage === "home" ? (
         <>
           <section className="hero" id="home">
-            <div className="hero-kicker">
-              <span className="pulse-dot" />TI 2B · 2026
-            </div>
-
             <div className="hero-title-wrap">
-              <span className="eyebrow-note">THE PEOPLE BEHIND THE DATA</span>
               <h1>
                 <span>DATALEARNERS</span>
                 <span className="outline-word">PEOPLE</span>
@@ -1442,10 +1437,6 @@ export default function App() {
 
             <header className="section-heading">
               <div>
-                <div className="section-label">
-                  <span>02</span>
-                  OUR PEOPLE
-                </div>
                 <h2>
                   ANGGOTA <span>KELAS</span>
                 </h2>
@@ -1558,10 +1549,6 @@ export default function App() {
           <section className={`gallery-section scroll-reveal ${revealedSections.has("gallery") ? "revealed" : ""}`} id="gallery">
             <div className="gallery-intro">
               <div>
-                <div className="section-label">
-                  <span>03</span>
-                  OUR MOMENTS
-                </div>
                 <h2>
                   CERITA DALAM
                   <br />
@@ -1602,7 +1589,6 @@ export default function App() {
                 />
                 <figcaption>
                   <div>
-                    <span>BATIK DAY · 01</span>
                     <strong>Batik Day 2026</strong>
                   </div>
                   <span className="gallery-arrow">
@@ -1635,7 +1621,6 @@ export default function App() {
                 />
                 <figcaption>
                   <div>
-                    <span>FIRST PHOTO AT 3Rd SEMESTER · 02</span>
                     <strong>First Day At Third Semester</strong>
                   </div>
                 </figcaption>
@@ -1665,7 +1650,6 @@ export default function App() {
                 />
                 <figcaption>
                   <div>
-                    <span>LAST CLASS ON SECOND SEMESTER · 03</span>
                     <strong>Last Class On Second Semester</strong>
                   </div>
                 </figcaption>
@@ -1693,10 +1677,6 @@ export default function App() {
             <div className="projects-orbit orbit-two" aria-hidden="true" />
             <header className="projects-heading">
               <div>
-                <div className="section-label">
-                  <span>04</span>
-                  WHAT WE BUILD
-                </div>
                 <h2>
                   TUGAS &amp; <span>PROJECT</span>
                 </h2>
@@ -1880,10 +1860,6 @@ export default function App() {
               </div>
 
               <div className="about-content">
-                <div className="section-label">
-                  <span>05</span>
-                  ABOUT OUR CLASS
-                </div>
                 <h2>
                   WE LEARN.
                   <br />
@@ -1940,10 +1916,6 @@ export default function App() {
           <header className="subpage-header">
             <div className="subpage-title-wrap">
               <div>
-                <div className="section-label">
-                  <span>03</span>
-                  FULL GALLERY
-                </div>
                 <h1>GALERI <span>MOMEN KELAS</span></h1>
               </div>
               <p style={{ margin: 0, color: "#9bc4dc", maxWidth: "420px", fontSize: "13px", lineHeight: 1.6 }}>
@@ -2006,10 +1978,6 @@ export default function App() {
           <header className="subpage-header">
             <div className="subpage-title-wrap">
               <div>
-                <div className="section-label">
-                  <span>04</span>
-                  ALL PROJECTS &amp; TASKS
-                </div>
                 <h1>TUGAS &amp; <span>PROJECT KELAS</span></h1>
               </div>
               <p style={{ margin: 0, color: "#9bc4dc", maxWidth: "440px", fontSize: "13px", lineHeight: 1.6 }}>
@@ -2085,10 +2053,6 @@ export default function App() {
 
           <div className="about-page-hero">
             <div className="about-page-copy">
-              <div className="section-label">
-                <span>05</span>
-                WHERE CURIOSITY MEETS LOGIC
-              </div>
               <h1>
                 Transforming Raw Data into <span>Future Stories.</span>
               </h1>
@@ -2112,15 +2076,10 @@ export default function App() {
                 <img src="/images/galeri/sem3.jpg" alt="Momen kebersamaan Datalearners di semester tiga" />
                 <figcaption>Growing together</figcaption>
               </figure>
-              <span className="about-page-photo-note">DATALEARNERS.XXV ✦ TI 2B</span>
             </div>
           </div>
 
           <div className="about-page-story">
-            <div className="about-page-story-label">
-              <span className="pulse-dot" />
-              OUR STORY
-            </div>
             <div>
               <h2>Where curiosity<br /><span>becomes impact.</span></h2>
               <p>
@@ -2843,9 +2802,6 @@ export default function App() {
       <footer className="site-footer" id="contact">
         <div className="footer-top">
           <div>
-            <span className="footer-kicker">
-              LET&apos;S MAKE SOMETHING COOL
-            </span>
             <h2>
               SAY HELLO,
               <br />
